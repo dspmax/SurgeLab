@@ -1,13 +1,17 @@
-# Maschwing
+# SurgeLab
 
-A Wi-Fi companion for **Native Instruments Maschine+ (Maschine Plus)**. Find a project, search your presets, audition a sample and download a copy from your browser. Leave the SD card in and USB Storage off.
+**Music tools by [trigasurge](https://trigasurge.com/)**
 
-## [Get Alpha 1](https://github.com/dspmax/maschwing/releases/tag/v0.1.0-alpha.1)
+Find a project on your **Maschine+**, audition a sample and download a copy over Wi-Fi from your phone or computer. Leave the SD card in and USB Storage off.
+
+**Maschwing is now SurgeLab.** If you came here from an older video, you’re in the right place. Alpha 1 still uses the original name. You can keep your current setup.
+
+## [Get Alpha 1](https://github.com/dspmax/SurgeLab/releases/tag/v0.1.0-alpha.1)
 
 | What you want to do | Download |
 | --- | --- |
-| Browse your Maschine+ over Wi-Fi | [Maschwing-Start.zip](https://github.com/dspmax/maschwing/releases/download/v0.1.0-alpha.1/Maschwing-Start.zip) |
-| Try six-digit pairing and the Tile Drift screensaver offline | [Maschwing-Preview.zip](https://github.com/dspmax/maschwing/releases/download/v0.1.0-alpha.1/Maschwing-Preview.zip) |
+| Browse your Maschine+ over Wi-Fi | [Maschwing-Start.zip](https://github.com/dspmax/SurgeLab/releases/download/v0.1.0-alpha.1/Maschwing-Start.zip) |
+| Try six-digit pairing and the Tile Drift screensaver offline | [Maschwing-Preview.zip](https://github.com/dspmax/SurgeLab/releases/download/v0.1.0-alpha.1/Maschwing-Preview.zip) |
 
 Extract the whole ZIP and open **START-HERE.html**. Neither download needs desktop Python.
 
@@ -17,11 +21,15 @@ Extract the whole ZIP and open **START-HERE.html**. Neither download needs deskt
 
 > **Experimental community software. Download and use at your own risk.** Back up your projects and samples first. Data loss, device problems and network exposure are possible. Provided as is, without warranty to the extent permitted by law. Independent of Native Instruments and inMusic. [Read the safety and liability notice](SAFETY.md) before connecting.
 
+## In the studio
+
+I’m building **SurgeLab Manager** for projects, files and plug-ins, and **SurgeLab Display** for a second screen on Android. I’m also working on two audio plug-ins. **SurgeLab Cast** sends audio and **SurgeLab Catch** receives it. These are works in progress, separate from the Alpha 1 downloads.
+
 ## Explore the developer build
 
-The rest of this page describes the development source on `main`. For the exact Alpha 1 source, use the [release tag](https://github.com/dspmax/maschwing/tree/v0.1.0-alpha.1).
+The rest of this page describes the development source on `main`. For the exact Alpha 1 source, use the [release tag](https://github.com/dspmax/SurgeLab/tree/v0.1.0-alpha.1).
 
-**[Download the source ZIP](https://github.com/dspmax/maschwing/archive/refs/heads/main.zip)** · [Make a library view](EXTENDING.md) · [Device setup](device/README.md) · [Roadmap](ROADMAP.md)
+**[Download the source ZIP](https://github.com/dspmax/SurgeLab/archive/refs/heads/main.zip)** · [Make a library view](EXTENDING.md) · [Device setup](device/README.md) · [Roadmap](ROADMAP.md)
 
 1. Extract the source ZIP. Open **web/index.html** directly on a computer. The demo generates its own sounds. You can leave your Maschine+ off.
 2. Click **Views → Drum hits**. Preview a kick, pick a snare, check both and choose **Review**. Download a ZIP with the original library folder names.
@@ -38,7 +46,7 @@ python -I -B tools/dev.py build
 python -I -B tools/dev.py preview
 ```
 
-Build writes **build/Maschwing-Demo.html** and **build/Maschwing-Source.zip**. Preview serves test data on this computer with the device HTTP handler. Use **End session** when finished.
+Build writes **build/SurgeLab-Demo.html** and **build/SurgeLab-Source.zip**. Preview serves test data on this computer with the device HTTP handler. Use **End session** when finished.
 
 **Licensing is pending.** We're collecting workflow ideas and test reports. Please hold code submissions and redistribution for now. [How to help](CONTRIBUTING.md).
 
@@ -58,9 +66,9 @@ The device browser focuses on library utilities. The standalone sequencer remain
 - **Device-hosted browser** is an [experimental read-only service](device/README.md) on port 8765. Search approved music folders, preview WAVs and download files from a phone or laptop on trusted private Wi-Fi. Requires an SSH launch. Add `--mirror` to opt in to dual-screen snapshots via NI MCP. Leave MCP off for ordinary browsing.
 - **Windows users** can continue using the original SSH bridge below for verified downloads and experimental MCP Live View.
 
-## Why Maschwing
+## Why SurgeLab
 
-I wanted to grab a sample from my Maschine+ without pulling the SD card or going into USB Storage mode. After a few card repairs, even copying a single WAV felt like a gamble. That's where Maschwing started.
+I wanted to grab a sample from my Maschine+ without pulling the SD card or going into USB Storage mode. After a few card repairs, even copying a single WAV felt like a gamble. That’s how this project started.
 
 The bigger idea is one place to work with your music, see what's on both displays and find extensions that other musicians have actually tried. If three people want a better sample browser, let's give them a shared one to improve.
 
@@ -68,9 +76,9 @@ The bigger idea is one place to work with your music, see what's on both display
 
 | Area | In this prototype | Next |
 | --- | --- | --- |
-| Files | Browse exFAT folders, preview WAVs on the PC and verify individual downloads with SHA-256 | [Upload a WAV without overwriting anything](https://github.com/dspmax/maschwing/issues/1) |
-| Live View | Capture both screens via MCP, refresh on demand or every two seconds, optionally control playback | [Measure lag and audio impact](https://github.com/dspmax/maschwing/issues/2) |
-| Community | [Catalog format and review process](catalog/README.md) for VST plug-ins, Lua scripts and tools | [Propose a first listing](https://github.com/dspmax/maschwing/issues/3) |
+| Files | Browse exFAT folders, preview WAVs on the PC and verify individual downloads with SHA-256 | [Upload a WAV without overwriting anything](https://github.com/dspmax/SurgeLab/issues/1) |
+| Live View | Capture both screens via MCP, refresh on demand or every two seconds, optionally control playback | [Measure lag and audio impact](https://github.com/dspmax/SurgeLab/issues/2) |
+| Community | [Catalog format and review process](catalog/README.md) for VST plug-ins, Lua scripts and tools | [Propose a first listing](https://github.com/dspmax/SurgeLab/issues/3) |
 
 Hardware uploads, deleting files and installing extensions are outside this build. Live View takes snapshots. It does not stream audio. A project file alone does not include its referenced samples.
 
@@ -94,11 +102,8 @@ The browser listens on the PC's loopback interface. One short-lived Python proce
 
 ## Join in
 
-Musicians can [report a hardware test](https://github.com/dspmax/maschwing/issues/new?template=hardware.md). Developers can [pick an open issue](https://github.com/dspmax/maschwing/issues) or [propose an extension](https://github.com/dspmax/maschwing/issues/new?template=extension.md). Start with [how we review changes](CONTRIBUTING.md). Share the exact release and firmware you tested, including what broke.
+Musicians can [report a hardware test](https://github.com/dspmax/SurgeLab/issues/new?template=hardware.md). Developers can [pick an open issue](https://github.com/dspmax/SurgeLab/issues) or [propose an extension](https://github.com/dspmax/SurgeLab/issues/new?template=extension.md). Start with [how we review changes](CONTRIBUTING.md). Share the exact release and firmware you tested, including what broke.
 
+## Acknowledgments
 
-## Inspiration
-
-Thanks to **Charles Vestal and the contributors to [Schwung for Ableton Move](https://github.com/charlesvestal/schwung)**. Seeing what a community could build around Move inspired this project and its name. Visit [schwung.dev](https://schwung.dev/) to see their work.
-
-Maschwing is an independent community project. It has no official affiliation with Schwung, Native Instruments, inMusic or Ableton.
+Thanks to Charles Vestal and the [Schwung community](https://github.com/charlesvestal/schwung) for the early inspiration. SurgeLab is an independent project by trigasurge, unaffiliated with Schwung, Native Instruments, inMusic or Ableton.

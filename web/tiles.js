@@ -112,7 +112,7 @@ function tileStudio(){
   if(ended)return;
   const items=blobs.map((blob,i)=>({path:[['Left.png','Right.png','Moves.json'][i]],size:blob.size,blob}));
   const zip=await zipFiles(items,r=>r.blob,()=>{});
-  if(!ended){saveAs(zip,'Maschwing-Tile-Drift.zip');notice('Two PNGs and a motion plan saved for development. No installer or executable code.')}
+  if(!ended){saveAs(zip,'SurgeLab-Tile-Drift.zip');notice('Two PNGs and a motion plan saved for development. No installer or executable code.')}
  });
  $('tileFull').onclick=async()=>{
   try{if(document.fullscreenElement)await document.exitFullscreen();else await canvas.requestFullscreen()}

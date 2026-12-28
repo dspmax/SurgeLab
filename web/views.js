@@ -10,7 +10,7 @@ const MaschwingViews=(()=>{
  }
  function validate(v){
   require(v&&Object.getPrototypeOf(v)!==null&&typeof v==='object'&&!Array.isArray(v),'Expected one view object.');
-  require(v.version===1,'Expected Maschwing library view version 1.');
+  require(v.version===1,'Expected SurgeLab library view version 1.');
   require(Object.keys(v).every(k=>fields.includes(k)),'Unknown field. Only library filters are allowed.');
   require(typeof v.id==='string'&&/^[a-z][a-z0-9-]{0,39}$/.test(v.id),'Use a short lowercase ID with letters, digits or hyphens.');
   require(label(v.name,48),'Choose a view name up to 48 characters.');
@@ -29,7 +29,7 @@ const MaschwingViews=(()=>{
  function parse(raw){
   require(typeof raw==='string'&&new TextEncoder().encode(raw).length<=limit,'Choose a JSON view up to 8 KiB.');
   let value;
-  try{value=JSON.parse(raw)}catch{throw Error('Unable to read JSON. Choose a Maschwing view file.')}
+  try{value=JSON.parse(raw)}catch{throw Error('Unable to read JSON. Choose a SurgeLab view file.')}
   return validate(value)
  }
  const fold=s=>s.normalize('NFC').toLowerCase();

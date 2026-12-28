@@ -1,6 +1,6 @@
-# Maschwing roadmap
+# SurgeLab roadmap
 
-Maschine is the place to play and compose. Maschwing should make the jobs around it easier. Start with a real task like getting files off the card without interrupting playback, locating the right preset or figuring out which samples a project needs.
+Maschine is the place to play and compose. SurgeLab should make the jobs around it easier. Start with a real task like getting files off the card without interrupting playback, locating the right preset or figuring out which samples a project needs.
 
 ## Interaction principles
 
@@ -18,7 +18,7 @@ Use the instrument for the music. The browser draws the UI and waveforms, decode
 
 Keep visible focus, generous touch targets and reduced-motion behavior. References include [W3C target guidance](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html) and [page visibility](https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API). Check the first screen on actual touch devices before release.
 
-For a hardware comparison, record a baseline with Maschwing off and a saved, representative project playing. Repeat with the idle browser, a search, an audition, a download and optional snapshots at five seconds. Record underruns, CPU peaks, response time and service memory for each case. Stop at the first audio glitch. Keep shorter mirror intervals experimental until measurements support them.
+For a hardware comparison, record a baseline with SurgeLab off and a saved, representative project playing. Repeat with the idle browser, a search, an audition, a download and optional snapshots at five seconds. Record underruns, CPU peaks, response time and service memory for each case. Stop at the first audio glitch. Keep shorter mirror intervals experimental until measurements support them.
 
 ## In the draft
 
@@ -33,7 +33,7 @@ The [device browser](device/README.md) finds files, auditions audio and collects
 | Play from an iPad | Show the selected sound, parameter names, ranges, units and values. Build eight large touch controls with fine movement, reset and a snapshot for A/B comparison. Start with a simulated plug-in. | Check a real instrument read-only first. Require a separate opt-in for changes, check the selected target before every change, rate-limit updates, read back values and disarm on disconnect. |
 | Add a plug-in | Show compatible versions, publisher, license, checksum, measured CPU and rollback steps. Start with an offline package inspector and manual installation guide. | Validate Linux x86-64 VST3 bundles on an isolated test host. Require independent hardware evidence. Keep executable installation outside the music browser. |
 
-The [NI Lab guide](https://docs.native-instruments.com/online-guides/maschine-plus-manual/en/maschine-plus-lab) describes parameter discovery and changes. The proposed touch controls use those values. A third-party plug-in's desktop graphical interface is outside this plan. See [Schwung](https://github.com/charlesvestal/schwung) for the community model that inspired this project.
+The [NI Lab guide](https://docs.native-instruments.com/online-guides/maschine-plus-manual/en/maschine-plus-lab) describes parameter discovery and changes. The proposed touch controls use those values. A third-party plug-in's desktop graphical interface is outside this plan.
 
 ## Wi-Fi first
 

@@ -22,6 +22,6 @@ def build():
     return html.replace("</body>", "\n".join(scripts) + "\n</body>")
 
 if __name__ == "__main__":
-    path = ROOT / "Maschwing-Demo.html"
+    path = ROOT / "SurgeLab-Demo.html"
     path.write_text(build(), encoding="utf8")
     print(path)

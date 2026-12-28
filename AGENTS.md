@@ -1,6 +1,6 @@
 # Start here
 
-Maschwing is an independent browser companion for Maschine+. This repository is the complete public starting point. No home lab, SSH credentials or physical instrument are required for offline work.
+SurgeLab is an independent browser companion for Maschine+. This repository is the complete public starting point. No home lab, SSH credentials or physical instrument are required for offline work.
 
 1. Read README.md, CONTRIBUTING.md and [the simulator brief](SIMULATOR.md). Check open issues before duplicating work.
 2. Open web/index.html directly for synthetic data. Keep web/app.js transport-independent. Use web/demo.js for offline fixtures. Run the tests below before and after changes.

@@ -1,4 +1,4 @@
-"""Start a temporary, read-only Maschwing session from the trusted studio computer."""
+"""Start a temporary, read-only SurgeLab session from the trusted studio computer."""
 import argparse
 import json
 import os

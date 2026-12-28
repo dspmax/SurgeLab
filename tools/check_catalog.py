@@ -1,4 +1,4 @@
-"""Offline checks for Maschwing listings. No links are fetched."""
+"""Offline checks for SurgeLab listings. No links are fetched."""
 import json
 from pathlib import Path
 import re

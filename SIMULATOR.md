@@ -24,7 +24,6 @@ The Windows bridge and the opt-in --mirror device session can request a real scr
 - [NI system documentation](https://docs.native-instruments.com/online-guides/maschine-plus-manual/en/the-maschine-plus-system) covers mounts, users, hardware, displays, watchdog and service lifecycle.
 - [NI browser workflow](https://docs.native-instruments.com/online-guides/maschine-plus-manual/en/using-the-browser) describes user-facing navigation.
 - [NI SDK examples](https://github.com/NativeInstruments/maschine-plus-sdk-examples) document plug-in development. The separate [NI tooling repository](https://github.com/NativeInstruments/claude) contains developer guidance.
-- [Schwung for Move](https://github.com/charlesvestal/schwung) inspired the community approach. Maschwing is independent.
 
 NI distinguishes the example additions and the underlying Maschine files. Leave built-in and modified proprietary files on the owner's equipment. Use links and original fixtures here. Keep personal projects separate from employer work and follow the policies that apply to your tools and computer.
 

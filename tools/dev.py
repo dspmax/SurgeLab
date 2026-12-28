@@ -1,4 +1,4 @@
-"""Offline commands for a downloaded Maschwing checkout. No installs, SSH or device access."""
+"""Offline commands for a downloaded SurgeLab checkout. No installs, SSH or device access."""
 import argparse
 import io
 import json
@@ -57,11 +57,11 @@ def new_view(slug):
 def package():
     files=CHECK["sources"]()
     demo=runpy.run_path(str(TOOLS/"pack_demo.py"))["build"]().encode("utf8")
-    CHECK["scan"]("Maschwing-Demo.html",demo)
+    CHECK["scan"]("SurgeLab-Demo.html",demo)
     buf=io.BytesIO()
     with ZipFile(buf,"w") as archive:
         for name,data in files.items():
-            info=ZipInfo("maschwing/"+name,date_time=(1980,1,1,0,0,0))
+            info=ZipInfo("SurgeLab/"+name,date_time=(1980,1,1,0,0,0))
             info.create_system=3
             info.external_attr=0o100644 << 16
             archive.writestr(info,data,compress_type=ZIP_DEFLATED)
@@ -70,13 +70,13 @@ def package():
     if out.resolve()!=out or out.is_symlink():
         raise ValueError("Expected a local build folder.")
     out.mkdir(exist_ok=True)
-    for name,data in [("Maschwing-Demo.html",demo),("Maschwing-Source.zip",buf.getvalue())]:
+    for name,data in [("SurgeLab-Demo.html",demo),("SurgeLab-Source.zip",buf.getvalue())]:
         target=out/name
         if target.is_symlink() or target.resolve()!=target or (target.exists() and target.stat().st_nlink>1):
             raise ValueError("Expected a regular build output.")
         target.write_bytes(data)
         print(f"Built build/{name} ({len(data):,} bytes)")
-    CHECK["check_archive"](out/"Maschwing-Source.zip",files)
+    CHECK["check_archive"](out/"SurgeLab-Source.zip",files)
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)

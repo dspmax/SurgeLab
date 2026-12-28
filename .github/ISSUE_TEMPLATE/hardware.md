@@ -6,7 +6,7 @@ title: "[Hardware] "
 
 **Workflow and expected behavior**
 
-**Maschwing commit or extension release, NativeOS version, computer OS and browser**
+**SurgeLab commit or extension release, NativeOS version, computer OS and browser**
 
 **Steps and actual result**
 

@@ -56,10 +56,10 @@ def sources():
 
 def check_archive(file, files):
     with zipfile.ZipFile(file) as archive:
-        if archive.namelist()!=["maschwing/"+name for name in files]:
+        if archive.namelist()!=["SurgeLab/"+name for name in files]:
             raise ValueError("Unexpected source archive contents.")
         for name, data in files.items():
-            if archive.read("maschwing/"+name)!=data:
+            if archive.read("SurgeLab/"+name)!=data:
                 raise ValueError(f"{name}: source archive mismatch.")
 
 def self_test():

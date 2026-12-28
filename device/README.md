@@ -1,4 +1,4 @@
-# Maschwing on Maschine+ · experimental
+# SurgeLab on Maschine+ · experimental
 
 > **Experimental community software. Download and use at your own risk.** Back up your projects and samples first. Data loss, device problems and network exposure are possible. Provided as is, without warranty to the extent permitted by law. Independent of Native Instruments and inMusic. [Read the safety and liability notice](../SAFETY.md) before connecting.
 
@@ -41,11 +41,11 @@ A project ZIP contains only supported files in that folder. The tool does not pa
 
 End any previous session first. On a trusted isolated network, enable MCP Server on the instrument and launch with `python -I -B device/launch.py --mirror`. Choose **Screen mirror** and capture once or select **Start mirror**. A frame contains both displays. Choose a 1, 2 or 5 second delay after each request. Leaving the view or hiding the tab pauses capture. Test one frame first during idle playback and stop if audio suffers.
 
-**[NI's MCP Server](https://docs.native-instruments.com/online-guides/maschine-plus-manual/en/maschine-plus-lab) has no password.** Other clients on the network can control the unit independently while it is enabled. Turn it off when done. Ending Maschwing does not disable MCP. The default bundle omits the capture adapter. When included it asks the local server only for `get_hardware_screenshot`, plus protocol setup and teardown. There is no general MCP proxy.
+**[NI's MCP Server](https://docs.native-instruments.com/online-guides/maschine-plus-manual/en/maschine-plus-lab) has no password.** Other clients on the network can control the unit independently while it is enabled. Turn it off when done. Ending SurgeLab does not disable MCP. The default bundle omits the capture adapter. When included it asks the local server only for `get_hardware_screenshot`, plus protocol setup and teardown. There is no general MCP proxy.
 
 ## Hardware test
 
-On December 18, 2026, a tester reported that the service started on one physical Maschine+, the browser displayed music folders and one file downloaded successfully. The report did not include a checksum comparison. Tested build [daaa312](https://github.com/dspmax/maschwing/commit/daaa312f3584353d1add6c0117c23b8972c14126).
+On December 18, 2026, a tester reported that the service started on one physical Maschine+, the browser displayed music folders and one file downloaded successfully. The report did not include a checksum comparison. Tested build [daaa312](https://github.com/dspmax/SurgeLab/commit/daaa312f3584353d1add6c0117c23b8972c14126).
 
 The new player, batch export, beat editor and dual-screen path still need tests on a real unit. To extend coverage, try searching for a known WAV in a nested folder and previewing it from the results. After selecting **End session**, check that the original private link no longer opens the library. Report the browser and firmware version without sharing the link, network addresses or file names.
 

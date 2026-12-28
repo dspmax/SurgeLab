@@ -1,4 +1,4 @@
-"""Maschwing. Windows browser for one verified Maschine+ on NativeOS 2.4.0. No installer or persistent device service."""
+"""SurgeLab. Windows browser for one verified Maschine+ on NativeOS 2.4.0. No installer or persistent device service."""
 import argparse
 import hashlib
 import io
@@ -625,7 +625,7 @@ def run(args):
 
 HTML=r'''<!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Maschwing / Maschine+</title>
+<title>SurgeLab / Maschine+</title>
 <style>
 *{box-sizing:border-box}body{font:15px "Segoe UI",system-ui,sans-serif;background:#101316;color:#f7f4eb;margin:0}main{max-width:1110px;margin:auto;padding:27px 32px 72px}header,.bar,.brand,.row,nav{display:flex;align-items:center;gap:12px}header{justify-content:space-between;padding-bottom:20px;border-bottom:1px solid #34383e}.brand{font-size:17px;font-weight:650}.mark{width:24px;height:24px;transform:skew(-12deg);background:repeating-linear-gradient(90deg,#ff9355 0 4px,transparent 4px 7px)}
 button,input{font:inherit;border:1px solid #42474b;background:#252a30;color:#f1f2f3;border-radius:6px;padding:9px 14px}button{cursor:pointer;font-weight:600;font-size:14px}button:hover{border-color:#f6a36e;color:#ffbd90}button:disabled{opacity:.5;cursor:default}.accent{color:#ffae76}h1{font-size:clamp(30px,4.8vw,49px);letter-spacing:-1.5px;margin:24px 0 3px}p{margin:4px 0 10px;line-height:1.5;color:#bac3c8}small,#count{color:#adb8be;font-size:13px}nav{gap:24px;border-bottom:1px solid #333a40;margin:18px 0 18px}nav button{font-size:16px;border:none;border-radius:0;background:none;padding:10px 0 12px;color:#aeb8bc;border-bottom:3px solid transparent}nav .on{border-color:#ff9558;color:#fff}
@@ -634,7 +634,7 @@ button,input{font:inherit;border:1px solid #42474b;background:#252a30;color:#f1f
 #displays{width:100%;max-width:960px;margin:18px auto;background:#020406;border:1px solid #454950;border-radius:8px;aspect-ratio:960/272}#screen{display:block;width:100%;height:auto}#screen[hidden]{display:none}#poll{min-width:0;accent-color:#ff9355}#status{white-space:pre-wrap;overflow-wrap:anywhere;color:#a8dfd0}nav{flex-wrap:wrap;gap:16px}label{cursor:pointer}
 </style>
 <main>
-<header><div class="brand"><i class="mark"></i>Maschwing <span class="accent" id="unit"></span></div><div class="bar"><span id="read">READ ONLY</span><button id="close">Disconnect</button></div></header>
+<header><div class="brand"><i class="mark"></i>SurgeLab <span class="accent" id="unit"></span></div><div class="bar"><span id="read">READ ONLY</span><button id="close">Disconnect</button></div></header>
 <h1 id="title">SD card</h1>
 <p id="meta">Waiting for the signed-in Windows session…</p>
 <nav><button id="files" class="on">SD card</button><button id="live">Live View</button><button id="discover">NI discoveries</button></nav>

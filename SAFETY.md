@@ -1,6 +1,6 @@
 # Safety and liability notice
 
-**Maschwing is experimental. Download, install and use it at your own risk.** Errors can interrupt playback, damage equipment, corrupt files, expose private information or require recovery. Test away from performances. Stop if anything behaves unexpectedly.
+**SurgeLab is experimental. Download, install and use it at your own risk.** Errors can interrupt playback, damage equipment, corrupt files, expose private information or require recovery. Test away from performances. Stop if anything behaves unexpectedly.
 
 ## Before connecting hardware
 
@@ -19,7 +19,7 @@
 
 ## Independence and ownership
 
-Maschwing is an independent community project. It is unaffiliated with Native Instruments, inMusic, Ableton and Schwung. Product names identify compatibility and acknowledge inspiration. Trademarks, logos, firmware, plug-ins and other third-party materials belong to their respective owners. No ownership of those materials or endorsement by their owners is claimed.
+SurgeLab is an independent community project. It is unaffiliated with Native Instruments, inMusic, Ableton and Schwung. Product names identify compatibility and acknowledge inspiration. Trademarks, logos, firmware, plug-ins and other third-party materials belong to their respective owners. No ownership of those materials or endorsement by their owners is claimed.
 
 This notice grants no software license or rights to third-party content. Check the repository's licensing status and the terms for each external component before redistributing anything.
 

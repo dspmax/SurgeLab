@@ -1,4 +1,4 @@
-# Extending Maschwing
+# Extending SurgeLab
 
 The first extension point is a **library view**. A view is a small JSON file that helps a musician find sounds in a folder, search, favorites or recent items. It gets no access to a file's bytes or to an instrument command. The same filter runs in the offline demo and the instrument-hosted browser.
 

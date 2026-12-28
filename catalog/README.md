@@ -1,6 +1,6 @@
 # Community catalog
 
-**No published listings yet.** Share a [proposal](https://github.com/dspmax/maschwing/issues/new?template=extension.md) for a Maschine+ instrument, effect, Lua script or companion tool. Keep the source and releases with the author. The directory contains metadata only.
+**No published listings yet.** Share a [proposal](https://github.com/dspmax/SurgeLab/issues/new?template=extension.md) for a Maschine+ instrument, effect, Lua script or companion tool. Keep the source and releases with the author. The directory contains metadata only.
 
 ## How a listing earns its status
 
@@ -11,4 +11,4 @@
 
 For a listing, copy [the fictional example](example.json) into `catalog/entries/<id>.json`, replace the placeholders and run `python -I -B tools/check_catalog.py`. Keep one entry per project. Point to an HTTPS release page with a fixed version. Include exact paths, restart needs, what is written and how to revert. Add reports as objects with `firmware` and `url` fields. A maintainer must verify the linked evidence before changing status.
 
-The validator checks structure, duplicate IDs, links and coverage. Reviewers still inspect the links, test claims and risks. Maschwing does not fetch or execute catalog code.
+The validator checks structure, duplicate IDs, links and coverage. Reviewers still inspect the links, test claims and risks. SurgeLab does not fetch or execute catalog code.

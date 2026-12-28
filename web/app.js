@@ -301,7 +301,7 @@ $('exportZip').onclick=()=>task('Preparing ZIP…',async()=>{
  const items=[...chosen.values()],folders=$('folders').checked;
  $('transfers').close();
  const blob=await zipFiles(items,readFile,(n,t)=>notice('Preparing ZIP · '+n+' of '+t),folders);
- if(!ended){saveAs(blob,'Maschwing-selection.zip');notice('Selection sent to your browser. Project samples must be selected separately.')}
+ if(!ended){saveAs(blob,'SurgeLab-selection.zip');notice('Selection sent to your browser. Project samples must be selected separately.')}
 });
 $('density').onclick=()=>$('density').setAttribute('aria-pressed',String($('table').classList.toggle('compact')));
 $('more').onclick=()=>{limit+=100;drawRows()};
@@ -330,7 +330,7 @@ document.addEventListener('keydown',e=>{
 });
 async function init(){
  $('end').hidden=simulated;$('add').hidden=!simulated;
- $('device').textContent=simulated?'Maschwing demo':'Maschine+';
+ $('device').textContent=simulated?'SurgeLab demo':'Maschine+';
  $('mode').textContent=simulated?'Offline':'Read only';
  $('deck').hidden=true;
  if(simulated){

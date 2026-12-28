@@ -184,9 +184,9 @@ function createSketch(){
  };
  $('bounce').onclick=()=>run(()=>{
   const file=renderBar(bar,bpm,buffers,ctx.sampleRate);
-  saveAs(file,'Maschwing-'+bpm+'.wav')
+  saveAs(file,'SurgeLab-'+bpm+'.wav')
  });
- $('midiSave').onclick=()=>saveAs(new Blob([drumMidi(bar,bpm)],{type:'audio/midi'}),'Maschwing-'+bpm+'.mid');
+ $('midiSave').onclick=()=>saveAs(new Blob([drumMidi(bar,bpm)],{type:'audio/midi'}),'SurgeLab-'+bpm+'.mid');
  $('midiLoad').onclick=()=>$('localMidi').click();
  $('localMidi').onchange=async()=>{
   const file=$('localMidi').files[0];$('localMidi').value='';
