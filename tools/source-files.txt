@@ -10,6 +10,8 @@ README.md
 ROADMAP.md
 SAFETY.md
 SIMULATOR.md
+announcements/2026-12-28-maschwing-is-now-surgelab.md
+assets/trigasurge.svg
 catalog/README.md
 catalog/example.json
 device/README.md

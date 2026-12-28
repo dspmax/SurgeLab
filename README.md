@@ -1,10 +1,10 @@
-# SurgeLab
+# <img src="assets/trigasurge.svg" alt="" width="40" height="40"> SurgeLab
 
-**Music tools by [trigasurge](https://trigasurge.com/)**
+**A suite of music tools by [trigasurge](https://trigasurge.com/), starting with Maschine+.**
 
 Find a project on your **Maschine+**, audition a sample and download a copy over Wi-Fi from your phone or computer. Leave the SD card in and USB Storage off.
 
-**Maschwing is now SurgeLab.** If you came here from an older video, you’re in the right place. Alpha 1 still uses the original name. You can keep your current setup.
+**[Maschwing is now SurgeLab](announcements/2026-12-28-maschwing-is-now-surgelab.md)** · Why I changed the name and where the project is going. Alpha 1 still uses the original name. You can keep your current setup.
 
 ## [Get Alpha 1](https://github.com/dspmax/SurgeLab/releases/tag/v0.1.0-alpha.1)
 
@@ -23,7 +23,15 @@ Extract the whole ZIP and open **START-HERE.html**. Neither download needs deskt
 
 ## In the studio
 
-I’m building **SurgeLab Manager** for projects, files and plug-ins, and **SurgeLab Display** for a second screen on Android. I’m also working on two audio plug-ins. **SurgeLab Cast** sends audio and **SurgeLab Catch** receives it. These are works in progress, separate from the Alpha 1 downloads.
+I’m building **SurgeLab** as the browser for managing projects, files and plug-ins. The tools below are in development for Maschine+. They’re separate from the Alpha 1 downloads.
+
+| In the Maschine+ browser | What it does |
+| --- | --- |
+| **SurgeLab extend** | Adds a second screen and touch controls on an Android tablet. |
+| **SurgeLab spooolfx** | Keeps a rolling recording so you can turn the part you just played into a loop. |
+| **SurgeLab miso** | Plays SoundFonts, from pianos to strings. |
+| **SurgeLab catch** | Receives audio over USB. |
+| **SurgeLab cast** | Sends audio over USB. |
 
 ## Explore the developer build
 

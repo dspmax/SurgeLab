@@ -1,6 +1,7 @@
 """Check the intended public text files without logging matched lines or values."""
 from pathlib import Path, PurePosixPath
 import re
+import hashlib
 import zipfile
 import subprocess
 import sys
@@ -44,13 +45,17 @@ def sources():
         if (not re.fullmatch(r"[A-Za-z0-9._/-]+",name) or relative.is_absolute()
             or relative.as_posix()!=name or ".." in relative.parts
             or any(p.startswith(".") and p not in (".gitignore",".github") for p in relative.parts)
-            or (name!=".gitignore" and relative.suffix not in {".md",".js",".cjs",".json",".py",".yml",".css",".html",".txt"})):
+            or (name not in (".gitignore","assets/trigasurge.svg") and relative.suffix not in {".md",".js",".cjs",".json",".py",".yml",".css",".html",".txt"})):
             raise ValueError("Unsafe entry in source manifest.")
         path = ROOT / name
         if path.resolve()!=path or path.is_symlink() or not path.is_file():
             raise ValueError(f"{name}: expected a regular source file.")
         data = path.read_bytes()
         scan(name,data)
+        # Only the approved, self-contained mark can ship as SVG.
+        if name == "assets/trigasurge.svg":
+            if hashlib.sha256(data.replace(b"\r\n", b"\n")).hexdigest() != "f07c609632a849d896ec901725aea460e96f7b254f6d004e8faea392bfa3bc06":
+                raise ValueError("Unexpected trigasurge artwork.")
         files[name] = data
     return files
 

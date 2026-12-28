@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1280" viewBox="0 0 320 320">
+  <title>trigasurge</title>
+  <rect x="0"  y="146" width="24" height="102" id="signal-green" fill="#22BD52"/>
+  <rect x="42" y="109" width="24" height="139" id="meter-yellow" fill="#FFBE08"/>
+  <rect x="84" y="72"  width="24" height="176" id="peak-red" fill="#F03435"/>
+  <path id="play-blue" fill="#0876F9" d="M126 72L252 160 126 248Z"/>
+  <path id="surge-orange" fill="#FF7808" d="M84 0C216 0 320 68 320 160S216 320 84 320C188 302 270 236 270 160S188 18 84 0Z"/>
+</svg>
