@@ -31,7 +31,7 @@ def check():
         CHECK["tracked"]()
     print(f"Checked {len(files)} public source files.",flush=True)
     for args in [
-        ("maschwing.py","--self-test"),("tools/check_catalog.py",),
+        ("surgelab.py","--self-test"),("tools/check_catalog.py",),
         ("device/test_web.py",),("device/launch.py","--check"),
         ("device/launch.py","--check","--mirror")
     ]:

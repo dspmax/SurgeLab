@@ -8,7 +8,7 @@ for(const name of ['library','views']){
  const code=fs.readFileSync(path.join(root,'web',name+'.js'),'utf8');
  new vm.Script(code,{filename:name+'.js'}).runInContext(ctx)
 }
-const {parse,compile,defaults}=vm.runInContext('MaschwingViews',ctx);
+const {parse,compile,defaults}=vm.runInContext('SurgeLabViews',ctx);
 const rows=[
  {path:['A','Kick 01.WAV'],size:700},
  {path:['B','kick 01.wav'],size:720},

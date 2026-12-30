@@ -1,6 +1,6 @@
 'use strict';
 // Library views v1. Input is JSON data, never JavaScript, regular expressions or markup.
-const MaschwingViews=(()=>{
+const SurgeLabViews=(()=>{
  const fields=['version','id','name','kinds','extensions','contains','minBytes','maxBytes','repeatedName'];
  const types=['Audio','Preset','MIDI','Project'];
  const limit=8192;

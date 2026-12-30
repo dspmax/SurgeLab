@@ -11,6 +11,7 @@ ROADMAP.md
 SAFETY.md
 SIMULATOR.md
 announcements/2026-12-28-maschwing-is-now-surgelab.md
+assets/README.md
 assets/trigasurge.svg
 catalog/README.md
 catalog/example.json
@@ -19,8 +20,9 @@ device/capture.py
 device/launch.py
 device/server.py
 device/test_web.py
+examples/views/README.md
 examples/views/liquid-drums.json
-maschwing.py
+surgelab.py
 tools/check_catalog.py
 tools/check_public.py
 tools/check_ui.cjs

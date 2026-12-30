@@ -1,7 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
-const src = fs.readFileSync(path.join(__dirname, '..', 'maschwing.py'), 'utf8');
+const src = fs.readFileSync(path.join(__dirname, '..', 'surgelab.py'), 'utf8');
 const [html, js] = src.split('<script>');
 assert.ok(js && js.includes('</script>'));
 const script = js.split('</script>')[0];

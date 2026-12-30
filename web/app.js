@@ -29,7 +29,7 @@ const favorites=new Map(),recent=new Map(),chosen=new Map();
 const filters=['All','Audio','Project','Preset','MIDI'];
 const nav={home:'All files',stars:'Favorites',recent:'Recent',live:'Screen mirror',community:'Community'};
 const dates=new Intl.DateTimeFormat(undefined,{month:'short',day:'numeric',year:'numeric'});
-const views=MaschwingViews.install(()=>rows.filter(r=>state.filter==='All'||kind(r)===state.filter),()=>{if(!ended)paint()});
+const views=SurgeLabViews.install(()=>rows.filter(r=>state.filter==='All'||kind(r)===state.filter),()=>{if(!ended)paint()});
 const projectView=handoff();
 const tilePreview=tileStudio();
 const sketch=simulated?createSketch():null;

@@ -4,16 +4,16 @@
 
 Find a project on your **Maschine+**, audition a sample and download a copy over Wi-Fi from your phone or computer. Leave the SD card in and USB Storage off.
 
-**[Maschwing is now SurgeLab](announcements/2026-12-28-maschwing-is-now-surgelab.md)** · Why I changed the name and where the project is going. Alpha 1 still uses the original name. You can keep your current setup.
+[Explore the studio tools](https://trigasurge.com/surgelab/) · [How SurgeLab started](announcements/2026-12-28-maschwing-is-now-surgelab.md) · [Follow releases](https://github.com/dspmax/SurgeLab/releases.atom)
 
 ## [Get Alpha 1](https://github.com/dspmax/SurgeLab/releases/tag/v0.1.0-alpha.1)
 
 | What you want to do | Download |
 | --- | --- |
-| Browse your Maschine+ over Wi-Fi | [Maschwing-Start.zip](https://github.com/dspmax/SurgeLab/releases/download/v0.1.0-alpha.1/Maschwing-Start.zip) |
-| Try six-digit pairing and the Tile Drift screensaver offline | [Maschwing-Preview.zip](https://github.com/dspmax/SurgeLab/releases/download/v0.1.0-alpha.1/Maschwing-Preview.zip) |
+| Browse your Maschine+ over Wi-Fi | [Download the Wi-Fi starter ZIP](https://github.com/dspmax/SurgeLab/releases/download/v0.1.0-alpha.1/Maschwing-Start.zip) |
+| Try six-digit pairing and the Tile Drift screensaver offline | [Download the offline preview ZIP](https://github.com/dspmax/SurgeLab/releases/download/v0.1.0-alpha.1/Maschwing-Preview.zip) |
 
-Extract the whole ZIP and open **START-HERE.html**. Neither download needs desktop Python.
+Alpha 1 keeps its original filenames and setup. Existing installations can stay as they are. Extract the whole ZIP and open **START-HERE.html**. Neither download needs desktop Python.
 
 **On hardware** the starter opens a temporary, read-only session using a private link. Use NativeOS 2.4.0, an exFAT card and a computer with OpenSSH. Use trusted private Wi-Fi only. HTTP is unencrypted. Read the setup guide before unlocking Advanced Features. Turn SSH off when finished.
 
@@ -25,11 +25,11 @@ Extract the whole ZIP and open **START-HERE.html**. Neither download needs deskt
 
 I’m building **SurgeLab** as the browser for managing projects, files and plug-ins. The tools below are in development for Maschine+. They’re separate from the Alpha 1 downloads.
 
-| In the Maschine+ browser | What it does |
+| Studio tool | What it does |
 | --- | --- |
 | **SurgeLab extend** | Adds a second screen and touch controls on an Android tablet. |
-| **SurgeLab spooolfx** | Keeps a rolling recording so you can turn the part you just played into a loop. |
-| **SurgeLab miso** | Plays SoundFonts, from pianos to strings. |
+| **SPOoOL FX** | Keeps a rolling recording so you can turn the part you just played into a loop. |
+| **MISO** | Plays SoundFonts, from pianos to strings. |
 | **SurgeLab catch** | Receives audio over USB. |
 | **SurgeLab cast** | Sends audio over USB. |
 
@@ -90,23 +90,25 @@ The bigger idea is one place to work with your music, see what's on both display
 
 Hardware uploads, deleting files and installing extensions are outside this build. Live View takes snapshots. It does not stream audio. A project file alone does not include its referenced samples.
 
-## Legacy Windows bridge
+## SurgeLab for Windows
+
+The Windows launcher on `main` is now **surgelab.py**. If you use a shortcut or script with a fresh checkout, update its filename. The published Alpha 1 ZIPs are unchanged.
 
 Use Python 3.11 or newer with the Windows OpenSSH client. The device check currently accepts **NativeOS 2.4.0** with an exFAT SD card. Leave USB Storage mode off. No extra Python packages are required.
 
 1. Read [NI's Maschine Plus Lab guide](https://docs.native-instruments.com/online-guides/maschine-plus-manual/en/maschine-plus-lab) and the device's `/AGENTS.md`. Use a trusted private network. Enable SSH only if comfortable with root access. Verify the device's SSH key before trusting it. The app requires an existing trusted entry for `maschine-plus.local` and refuses changed keys.
-2. Download and inspect [maschwing.py](maschwing.py). From PowerShell in its folder, run the following. The first command works offline.
+2. Download and inspect [surgelab.py](surgelab.py). From PowerShell in its folder, run the following. The first command works offline.
 
 ```powershell
-python -I -B .\maschwing.py --self-test
-python -I -B .\maschwing.py
+python -I -B .\surgelab.py --self-test
+python -I -B .\surgelab.py
 ```
 
 3. Enter the device password at the SSH prompt only. A browser tab opens on your PC. Keep the full local URL private. Try a short WAV you can afford to lose. Downloads go to a new folder under `Downloads\Maschine-M01`. The limit is 64 MiB per supported file and 5,000 entries per folder.
 4. For **Live View**, turn on MCP Server on Maschine+ and select the tab. **NI's MCP server has no password. Anyone on the network can control the device while it is enabled.** Switch it off when finished. Play and Stop require launching with `--transport` and pressing a button. Check playback on the hardware if a command times out.
 5. Click **Disconnect** and disable device services you no longer need. Disconnecting does not stop playback or turn off SSH or MCP.
 
-The browser listens on the PC's loopback interface. One short-lived Python process runs on the device over SSH. Inspect that code offline with `--preview`. SD access is read-only in this prototype. The optional NI discoveries scan records matching documentation and exported script references under `Downloads\Maschwing\Surveys` on the PC. Keep those reports private.
+The browser listens on the PC's loopback interface. One short-lived Python process runs on the device over SSH. Inspect that code offline with `--preview`. SD access is read-only in this prototype. The optional NI discoveries scan saves matching documentation and exported script references in the existing Surveys folder under Downloads on your PC. Keep those reports private.
 
 ## Join in
 

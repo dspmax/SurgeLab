@@ -1,4 +1,4 @@
-# Maschwing is now SurgeLab
+# How SurgeLab started
 
 December 28, 2026 · [trigasurge](https://trigasurge.com/)
 
@@ -12,7 +12,7 @@ That’s a different direction from where I started. I didn’t want the name to
 
 Charles, thanks for the inspiration. And thanks to everyone who’s been trying this out and telling me where you get stuck.
 
-If you came here from an older video, you’re in the right place. [Alpha 1](https://github.com/dspmax/SurgeLab/releases/tag/v0.1.0-alpha.1) still has Maschwing on the downloads. You can keep using it. The new tools are still in development.
+If you came here from an older video, you’re in the right place. [Alpha 1](https://github.com/dspmax/SurgeLab/releases/tag/v0.1.0-alpha.1) keeps the original filenames. You can keep using it. The new tools are still in development.
 
 What’s the one thing you wish you could do from your phone without interrupting a session on Maschine+? [Tell me here](https://github.com/dspmax/SurgeLab/issues/new?template=extension.md).
 
