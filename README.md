@@ -1,10 +1,14 @@
 # <img src="assets/trigasurge.svg" alt="" width="40" height="40"> SurgeLab
 
-**A suite of music tools by [trigasurge](https://trigasurge.com/), starting with Maschine+.**
+**Tools for standalone Maschine+ by [trigasurge](https://trigasurge.com/).**
 
-Find a project on your **Maschine+**, audition a sample and download a copy over Wi-Fi from your phone or computer. Leave the SD card in and USB Storage off.
+I wanted to bend one note of a chord, send the synth through a hardware pedal and fade in the effect on its own fader. I ended up with [one synth playing through four Maschine Sounds](studio/one-synth-four-sounds.md).
 
-[Explore the studio tools](https://trigasurge.com/surgelab/) · [How SurgeLab started](announcements/2026-12-28-maschwing-is-now-surgelab.md) · [Follow releases](https://github.com/dspmax/SurgeLab/releases.atom)
+**[Play the MPE demo](https://trigasurge.com/surgelab/midiroute/#mpe)** · [Explore SurgeLab on trigasurge.com](https://trigasurge.com/surgelab/) · [Follow releases](https://github.com/dspmax/SurgeLab/releases.atom)
+
+In the demo, play the chord and drag the bend slider. Switch between **Top note** and **Whole chord** to hear what MIDI Polyphonic Expression (MPE) changes. Your browser generates the sound. No hardware or installation required.
+
+**Available today** · The free Wi-Fi alpha lets you find a project, audition a sample and download a file from Maschine+ with the SD card in place. The plug-ins below are private studio builds.
 
 ## [Get Alpha 1](https://github.com/dspmax/SurgeLab/releases/tag/v0.1.0-alpha.1)
 
@@ -23,15 +27,23 @@ Alpha 1 keeps its original filenames and setup. Existing installations can stay 
 
 ## In the studio
 
-I’m building **SurgeLab** as the browser for managing projects, files and plug-ins. The tools below are in development for Maschine+. They’re separate from the Alpha 1 downloads.
+[See the four Sounds](https://trigasurge.com/lab/#four-sounds) · [Read the routing notes](studio/one-synth-four-sounds.md) · [What's next](ROADMAP.md)
 
-| Studio tool | What it does |
+These links open the studio pages on **trigasurge.com**. Alpha 1 contains the Wi-Fi starter and a separate offline preview. Plug-in downloads will appear under [Releases](https://github.com/dspmax/SurgeLab/releases) when ready.
+
+| Tool | What I use it for |
 | --- | --- |
-| **SurgeLab extend** | Adds a second screen and touch controls on an Android tablet. |
-| **SPOoOL FX** | Keeps a rolling recording so you can turn the part you just played into a loop. |
-| **MISO** | Plays SoundFonts, from pianos to strings. |
-| **SurgeLab catch** | Receives audio over USB. |
-| **SurgeLab cast** | Sends audio over USB. |
+| [MIDIroute](https://trigasurge.com/surgelab/midiroute/) | Play an external synth from an MPE controller and keep each finger's expression on its own channel. |
+| [USBroute](https://trigasurge.com/surgelab/usbroute/) | Share a stereo USB return across several Sounds or send a mix to a hardware sampler. |
+| [USBinsert](https://trigasurge.com/surgelab/usbinsert/) | Send one Sound through a hardware effect, align the return and blend it back in. |
+| [SPOoOL FX](https://trigasurge.com/surgelab/spoool-fx/) | Grab a phrase I just played from a rolling audio recording, trim it and make a loop. |
+| [SPOoOL MIDI](https://trigasurge.com/surgelab/spoool-midi/) | Capture a MIDI performance and try variations before keeping a Pattern. |
+| [Master](https://trigasurge.com/surgelab/master/) | Compare EQ against a reference and watch loudness and peaks while finishing a mix. |
+| [MAD](https://trigasurge.com/surgelab/mad/) | Blend distortion and wavefolding under a clean part. |
+| [MISO](https://trigasurge.com/surgelab/miso/) | Play SoundFont instruments from the pads. |
+| [Extend](https://trigasurge.com/surgelab/extend/) | Put meters and touch controls on an Android tablet. |
+
+Looking for the [Wi-Fi Manager](https://trigasurge.com/surgelab/wi-fi-manager/)? Start with [Alpha 1](https://github.com/dspmax/SurgeLab/releases/tag/v0.1.0-alpha.1) above. The rest of this README covers the public browser project.
 
 ## Explore the developer build
 
@@ -76,7 +88,7 @@ The device browser focuses on library utilities. The standalone sequencer remain
 
 ## Why SurgeLab
 
-I wanted to grab a sample from my Maschine+ without pulling the SD card or going into USB Storage mode. After a few card repairs, even copying a single WAV felt like a gamble. That’s how this project started.
+I wanted to grab a sample from my Maschine+ without pulling the SD card or going into USB Storage mode. After a few card repairs, even copying a single WAV felt like a gamble. That’s [how this project started](announcements/2026-12-28-maschwing-is-now-surgelab.md).
 
 The bigger idea is one place to work with your music, see what's on both displays and find extensions that other musicians have actually tried. If three people want a better sample browser, let's give them a shared one to improve.
 

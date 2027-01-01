@@ -1,6 +1,23 @@
 # SurgeLab roadmap
 
-Maschine is the place to play and compose. SurgeLab should make the jobs around it easier. Start with a real task like getting files off the card without interrupting playback, locating the right preset or figuring out which samples a project needs.
+## From the studio to a public release
+
+**Available now** · [Alpha 1](https://github.com/dspmax/SurgeLab/releases/tag/v0.1.0-alpha.1) is the read-only Wi-Fi starter and offline preview. [Try a per-note bend](https://trigasurge.com/surgelab/midiroute/#mpe) in your browser or explore the [studio tools](https://trigasurge.com/surgelab/).
+
+**On hardware** · [One synth, four Sounds](studio/one-synth-four-sounds.md) documents a standalone Maschine+ setup using MIDIroute, USBroute, USBinsert and MAD. A separate test put three pairs of virtual MIDI ports in Maschine's input and output lists. These builds are still in the studio.
+
+| Next question | What would convince me |
+| --- | --- |
+| Can I play a synth while recording drums in another Group? | The synth keeps playing, only the intended drum notes appear in the take, and focus stays on the drums. Check hardware and internal destinations separately. |
+| Can I capture the phrase I just played? | Check the audio loop in SPOoOL FX and the MIDI performance in SPOoOL MIDI. Compare the original and processed versions, including held notes and per-note expression. |
+| Can I come back tomorrow? | Reopen a project and a saved Sound, check the selected devices and levels, then repeat with a missing cable. A different instrument must never receive the missing device's notes. |
+| Can another musician install it? | Test a clean setup and an update on a second unit. Document compatibility, permissions, known issues, removal and a tested way back. |
+
+I'll share findings as those tests progress. A studio write-up describes a particular setup. Check [Releases](https://github.com/dspmax/SurgeLab/releases) for downloadable builds.
+
+## Browser companion
+
+The first job was getting files off the card without interrupting a session. The next is making sure the project you take home still has its samples.
 
 ## Interaction principles
 
@@ -24,7 +41,7 @@ For a hardware comparison, record a baseline with SurgeLab off and a saved, repr
 
 The [device browser](device/README.md) finds files, auditions audio and collects a set across folders. Review shows the full selection before download and offers a choice of library paths or flat numbered files. Project handoff packages a dedicated folder and compares the included files by content across versions. The optional mirror requests still images of both screens. The [hardware report](device/README.md#hardware-test) covers an earlier build. The remaining paths need independent hardware reports.
 
-## Next decisions in priority order
+## Browser priorities
 
 | Outcome | First useful version | Evidence before expanding access |
 | --- | --- | --- |

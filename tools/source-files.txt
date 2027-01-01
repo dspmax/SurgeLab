@@ -22,6 +22,7 @@ device/server.py
 device/test_web.py
 examples/views/README.md
 examples/views/liquid-drums.json
+studio/one-synth-four-sounds.md
 surgelab.py
 tools/check_catalog.py
 tools/check_public.py
